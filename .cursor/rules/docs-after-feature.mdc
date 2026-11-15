@@ -1,0 +1,37 @@
+---
+description: Após concluir a implementação de uma feature, revisar e atualizar a documentação do produto.
+alwaysApply: true
+---
+
+# Docs after feature
+
+Quando a **implementação de uma feature** estiver concluída (código da feature pronto neste chat/tarefa), a definição de pronto inclui documentação — não só o código.
+
+## Checklist obrigatório
+
+1. **Revisar** `docs/project-overview.md` — comportamento de produto refletido?
+2. **Revisar** `docs/architecture.md` — stack, camadas, fluxos, permissões, schema/DAL alinhados ao que foi implementado?
+3. **Atualizar** apenas o que estiver desatualizado (edição cirúrgica; não reescrever o documento inteiro sem necessidade).
+4. **Swagger / OpenAPI** — só se **ambas** forem verdade:
+   - a feature alterou contrato HTTP (rotas REST, payloads de API pública), **e**
+   - já existir artefato versionado no repo (`**/swagger*.{json,yml,yaml}`, `**/openapi*.{json,yml,yaml}`, ou equivalente em `docs/api/`)
+   - Se não houver artefato **ou** a feature for só Server Actions / UI / DAL interno → **pular** (não criar OpenAPI do zero).
+
+## Fora deste checklist
+
+- `README.md` — **não** é obrigatório no fecho de feature; use `/documentation-writer` quando for sync de onboarding.
+- `AGENTS.md` — não atualizar por esta regra.
+- Inventar Swagger/REST só para “completar” o checklist.
+
+## Como atualizar
+
+- Preferir sync profundo com `/documentation-writer` quando o usuário pedir ou quando houver várias seções a alinhar.
+- Se o delta for pequeno e óbvio (ex.: uma linha em architecture sobre soft-delete), pode editar direto os arquivos do checklist.
+- Código é a fonte da verdade: documentar só o que está no repo.
+
+## Relação com a skill
+
+| Peça | Papel |
+| ---- | ----- |
+| Esta Rule | Obrigação no fecho da feature (overview + architecture + Swagger condicional) |
+| `/documentation-writer` | Sync sob comando: mesmos docs + README + Swagger se existir; relatório antes de editar |

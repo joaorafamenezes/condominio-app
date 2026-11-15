@@ -1,7 +1,7 @@
 # PRD — CondoResolve
 
 > Tipo: PRD inicial · Data: 2026-11-11
-> **Status:** Aguardando implementação
+> **Status:** Implementada
 >
 > <!-- Valores possíveis: "Aguardando implementação" | "Implementada". Atualize para "Implementada" quando todas as specs estiverem concluídas. -->
 
